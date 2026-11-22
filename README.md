@@ -220,3 +220,9 @@ The fast path duplicates some parsing logic, so it remains limited to the common
 - [Redis Serialization Protocol (RESP) specification](https://redis.io/docs/latest/develop/reference/protocol-spec/)
 - [Redis command documentation](https://redis.io/docs/latest/commands/)
 - [SIEVE documentation](https://cachemon.github.io/SIEVE-website/)
+
+## License
+
+[MIT](LICENSE)
+
+Mini-Redis is an independent educational project. It is not affiliated with, endorsed by, or derived from Redis.
