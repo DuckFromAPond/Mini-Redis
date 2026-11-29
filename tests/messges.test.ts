@@ -1,7 +1,7 @@
 import { expect, test, vi } from 'vitest'
-import { handleMessages } from '@/src/messages.js';
-import { Store } from '@/src/store.js';
-import { IncompleteResp } from '@/src/resp.js';
+import { handleMessages } from '@/messages.js';
+import { Store } from '@/store.js';
+import { IncompleteResp } from '@/resp.js';
 
 test('PING command -> parse -> command -> serialize -> PONG', () => { 
     const store = new Store();

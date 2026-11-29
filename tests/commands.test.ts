@@ -1,11 +1,11 @@
 import { expect, test } from 'vitest'
-import { handleCommands } from '@/src/commands.js';
-import { Store } from '@/src/store.js';
-import { SimpleString } from '@/src/resp.js';
+import { handleCommands } from '@/commands.js';
+import { Store } from '@/store.js';
+import { SimpleString } from '@/resp.js';
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { serverConfig } from "@/src/config.js";
+import { serverConfig } from "@/config.js";
 
 // PING test 
 test('PING command', () => { 
@@ -82,9 +82,8 @@ test("SAVE command", async () => {
         store.set("name", "coffee");
 
         await expect(handleCommands(["save"], store)).resolves.toEqual(new SimpleString("OK"));
-        await expect(readFile(savePath, "utf8")).resolves.toBe(
-            JSON.stringify([...store.data.entries()], null, 2),
-        );
+        const snapshot = JSON.parse(await readFile(savePath, "utf8"));
+        expect(snapshot).toEqual([["name", { type: "string", value: "coffee" }]]);
     } finally {
         await rm(directory, { recursive: true, force: true });
     }
@@ -104,10 +103,7 @@ test("loading a saved snapshot restores strings and lists", async () => {
 
         const restored = await Store.load(savePath);
         expect(restored.get("name")).toBe("coffee");
-        expect(restored.data.get("queue")).toEqual({
-            type: "list",
-            value: ["second", "first"],
-        });
+        expect(restored.lrange("queue", 0, -1)).toEqual(["second", "first"]);
     } finally {
         // clean up dir 
         await rm(directory, { recursive: true, force: true });

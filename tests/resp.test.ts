@@ -1,7 +1,7 @@
 // parse returns a list: one entry per RESP value found in the input
 
 import { describe, expect, test } from 'vitest'
-import { IncompleteResp, parse, parseCommandBatch } from '@/src/resp.js'
+import { IncompleteResp, parse, parseCommandBatch } from '@/resp.js'
 
 // one value in the input 
 describe('one value test with parse', () => { 

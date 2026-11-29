@@ -1,5 +1,5 @@
-import { Store } from "@/src/store.js";
-import { SimpleString, parseInteger } from "@/src/resp.js";
+import { Store } from "@/store.js";
+import { SimpleString, parseInteger } from "@/resp.js";
 
 type CommandResult = string | number | SimpleString | null | Error | string[];
 

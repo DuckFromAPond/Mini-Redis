@@ -1,8 +1,8 @@
 import { readFile, writeFile, rename, rm } from "node:fs/promises";
 import { resolve } from "node:path";
 import { randomUUID } from "node:crypto";
-import { Sieve } from "@/src/sieve.js";
-import { serverConfig,type Config, getConfigValue, parseMemoryLimit } from "@/src/config.js";
+import { Sieve } from "@/sieve.js";
+import { serverConfig,type Config, getConfigValue, parseMemoryLimit } from "@/config.js";
 
 // entry can either be a list or a string 
 type Entry = 

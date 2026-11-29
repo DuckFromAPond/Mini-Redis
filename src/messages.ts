@@ -1,6 +1,6 @@
-import { parse, parseCommandBatch, serialize, IncompleteResp } from "@/src/resp.js";
-import { handleCommands } from "@/src/commands.js";
-import { Store } from "@/src/store.js";
+import { parse, parseCommandBatch, serialize, IncompleteResp } from "@/resp.js";
+import { handleCommands } from "@/commands.js";
+import { Store } from "@/store.js";
 
 type RespValue = string | number | null | Error | RespValue[];
 

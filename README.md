@@ -131,11 +131,11 @@ handleMessages
 client
 ```
 
-- **Server (`src/server.ts`):** accepts TCP connections, buffers partial commands, and writes responses.
-- **Message handling (`src/messages.ts`):** parses input, dispatches commands, and serializes responses. Incomplete RESP input returns to the server for more data.
-- **RESP (`src/resp.ts`):** provides a general parser and a fast path for arrays of bulk-string arguments. The general parser handles other supported RESP shapes.
-- **Commands (`src/commands.ts`):** maps case-insensitive command names to handlers.
-- **Store (`src/store.ts`):** holds strings and lists, tracks expiration and estimated memory use, and applies the configured eviction policy.
+- **Server (` server.ts`):** accepts TCP connections, buffers partial commands, and writes responses.
+- **Message handling (` messages.ts`):** parses input, dispatches commands, and serializes responses. Incomplete RESP input returns to the server for more data.
+- **RESP (` resp.ts`):** provides a general parser and a fast path for arrays of bulk-string arguments. The general parser handles other supported RESP shapes.
+- **Commands (` commands.ts`):** maps case-insensitive command names to handlers.
+- **Store (` store.ts`):** holds strings and lists, tracks expiration and estimated memory use, and applies the configured eviction policy.
 
 ## Performance
 

@@ -1,7 +1,7 @@
 import { expect, test, vi } from 'vitest'
 import net from "node:net"
 import { Redis }from "ioredis"
-import { startServer } from "@/src/server.js"
+import { startServer } from "@/server.js"
 
 test("PING over a real connection", async () => {
     // start server at any free port 

@@ -2,9 +2,9 @@ import { describe, expect, test } from "vitest";
 import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { Sieve } from "@/src/sieve.js";
-import { serverConfig } from "@/src/config.js";
-import { Store } from "@/src/store.js";
+import { Sieve } from "@/sieve.js";
+import { serverConfig } from "@/config.js";
+import { Store } from "@/store.js";
 
 describe("Sieve", () => {
     test("evict returns undefined when there are no keys", () => {

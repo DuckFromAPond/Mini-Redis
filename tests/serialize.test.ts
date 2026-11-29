@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { serialize } from '@/src/resp.js';
+import { serialize } from '@/resp.js';
 
 test('serialize bulk string "coffee"', () => { 
     expect(serialize("coffee")).toEqual("$6\r\ncoffee\r\n"); 

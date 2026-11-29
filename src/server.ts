@@ -1,8 +1,8 @@
 import net from "node:net"
-import { Store } from "@/src/store.js";
-import { handleMessages } from "@/src/messages.js";
-import { IncompleteResp } from "@/src/resp.js";
-import { serverConfig, type Config } from "@/src/config.js";
+import { Store } from "@/store.js";
+import { handleMessages } from "@/messages.js";
+import { IncompleteResp } from "@/resp.js";
+import { serverConfig, type Config } from "@/config.js";
 
 /**
  * Starts the Redis-like server and loads its snapshot.

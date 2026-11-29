@@ -1,4 +1,4 @@
-import { startServer } from "@/src/server.js";
+import { startServer } from "@/server.js";
 import path from "node:path";
 
 const portArg = process.argv[2];
