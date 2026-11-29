@@ -2,6 +2,10 @@
 
 Mini-Redis is a small Redis-like server written in TypeScript. It implements a subset of Redis commands and RESP2 to explore how a server parses TCP data, executes commands, and returns responses.
 
+
+https://github.com/user-attachments/assets/bbb2e7ee-f52f-4915-b262-e843acd20c99
+
+
 ## Requirements
 
 - Node.js and npm
@@ -216,3 +220,9 @@ The fast path duplicates some parsing logic, so it remains limited to the common
 - [Redis Serialization Protocol (RESP) specification](https://redis.io/docs/latest/develop/reference/protocol-spec/)
 - [Redis command documentation](https://redis.io/docs/latest/commands/)
 - [SIEVE documentation](https://cachemon.github.io/SIEVE-website/)
+
+## License
+
+[MIT](LICENSE)
+
+Mini-Redis is an independent educational project. It is not affiliated with, endorsed by, or derived from Redis.
